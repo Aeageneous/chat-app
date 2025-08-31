@@ -1,0 +1,114 @@
+/* Genel font ve sayfa ortalama */
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f7f7f7;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+
+/* Başlıklar */
+h1, h2 {
+  color: #222;
+  font-weight: bold;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+
+
+/* Form elemanları */
+input, textarea, select, button {
+  font-size: 16px;
+  padding: 8px;
+  margin: 8px 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Butonlar */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Linkler */
+a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tehlikeli linkler için */
+a.danger {
+  color: red;
+  font-weight: bold;
+}
+
+a.danger:hover {
+  text-decoration: underline;
+}
+
+/* Liste Stilini Güzelleştir */
+
+ul, ol {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+ul li, ol li {
+  padding: 6px;
+  border-bottom: 1px solid #ccc;
+}
+
+
+@media (max-width: 900px) {
+  body {
+    padding: 10px;
+  }
+
+  input, textarea, select, button {
+    width: 100%;
+  }
+}
+
+/* Hata mesajı rengi */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Linki buton gibi gösteren özel stil */
+.button-link {
+  display: inline-block;
+  padding: 6px 12px;
+  background-color: #ccc;
+  color: black;
+  text-decoration: none;
+  border: 1px solid #999;
+  border-radius: 4px;
+  margin-right: 8px;
+}
+
+.button-link:hover {
+  background-color: #bbb;
+}
